@@ -263,16 +263,6 @@
       {
          "dedicatedAgents": 0,
          "dedicatedAgents_used": 0,
-         "displayName": "Apex.AI, Inc",
-         "ghLargeRunners": 0,
-         "ghLargeRunners_used": 0,
-         "id": 1474,
-         "resourcePacks": 1,
-         "resourcePacks_used": 0
-      },
-      {
-         "dedicatedAgents": 0,
-         "dedicatedAgents_used": 0,
          "displayName": "Applied Intuition Inc.",
          "ghLargeRunners": 0,
          "ghLargeRunners_used": 0,
@@ -603,16 +593,6 @@
       {
          "dedicatedAgents": 0,
          "dedicatedAgents_used": 0,
-         "displayName": "Circuitsutra Technologies Pvt Ltd",
-         "ghLargeRunners": 0,
-         "ghLargeRunners_used": 0,
-         "id": 1473,
-         "resourcePacks": 1,
-         "resourcePacks_used": 0
-      },
-      {
-         "dedicatedAgents": 0,
-         "dedicatedAgents_used": 0,
          "displayName": "Cirrus Link Solutions , LLC",
          "ghLargeRunners": 0,
          "ghLargeRunners_used": 0,
@@ -928,7 +908,7 @@
          "ghLargeRunners_used": 0,
          "id": 968,
          "resourcePacks": 1,
-         "resourcePacks_used": 0
+         "resourcePacks_used": 1
       },
       {
          "dedicatedAgents": 0,
@@ -2373,6 +2353,16 @@
       {
          "dedicatedAgents": 0,
          "dedicatedAgents_used": 0,
+         "displayName": "SiliconAuto B.V",
+         "ghLargeRunners": 0,
+         "ghLargeRunners_used": 0,
+         "id": 1810,
+         "resourcePacks": 1,
+         "resourcePacks_used": 0
+      },
+      {
+         "dedicatedAgents": 0,
+         "dedicatedAgents_used": 0,
          "displayName": "Software Heritage Foundation - Inria Foundation",
          "ghLargeRunners": 0,
          "ghLargeRunners_used": 0,
@@ -2669,16 +2659,6 @@
          "id": 1248,
          "resourcePacks": 1,
          "resourcePacks_used": 1
-      },
-      {
-         "dedicatedAgents": 0,
-         "dedicatedAgents_used": 0,
-         "displayName": "Topio Networks",
-         "ghLargeRunners": 0,
-         "ghLargeRunners_used": 0,
-         "id": 1441,
-         "resourcePacks": 0,
-         "resourcePacks_used": 0
       },
       {
          "dedicatedAgents": 0,
@@ -3814,6 +3794,24 @@
                   "https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/issues/6946"
                ],
                "resourcePacks": 0
+            }
+         ]
+      },
+      {
+         "project": {
+            "id": "iot.kura"
+         },
+         "sponsoringOrganizations": [
+            {
+               "comment": "",
+               "dedicatedAgents": 0,
+               "displayName": "Eurotech",
+               "ghLargeRunners": 0,
+               "id": 968,
+               "requestTickets": [
+                  "https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/work_items/8116"
+               ],
+               "resourcePacks": 1
             }
          ]
       }

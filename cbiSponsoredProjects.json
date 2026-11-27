@@ -600,5 +600,20 @@
         "comment": ""
       }
     ]
+  },
+  {
+    "project_id": "iot.kura",
+    "sponsoringOrganizations": [
+      {
+        "name": "Eurotech",
+        "resourcePacks": 1,
+        "dedicated": 0,
+        "runners": 0,
+        "tickets": [
+          "https://gitlab.eclipse.org/eclipsefdn/helpdesk/-/work_items/8116"
+        ],
+        "comment": ""
+      }
+    ]
   }
 ]
